@@ -1,0 +1,6 @@
+{
+  "name": "ScriptVox - Estudio de Guiones y Audio AI",
+  "description": "Crea, sube y organiza guiones para Reels, TikToks, Ads y Posts. Genera audios ultra-naturales con voces Gemini TTS y herramientas de edición rápida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
